@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>哈基米音乐播放器</title>
+
+    <!-- APlayer CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+
+    <!-- 自定义样式 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🎵 哈基米音乐播放器</h1>
+
+        <!-- 音源切换按钮 -->
+        <div class="source-buttons">
+            <button class="source-btn active" data-source="netease">网易云音源</button>
+            <button class="source-btn" data-source="hajimi">哈基米音源</button>
+        </div>
+
+        <!-- 播放器容器 -->
+        <div class="player-wrapper">
+            <!-- 网易云音源播放器 -->
+            <div id="netease-player" class="player-container active">
+                <meting-js
+                    server="netease"
+                    type="playlist"
+                    id="2155687041"
+                    fixed="false"
+                    autoplay="false"
+                    theme="#2196F3"
+                    loop="all"
+                    order="list"
+                    preload="auto"
+                    list-folded="false"
+                    list-max-height="400px">
+                </meting-js>
+            </div>
+
+            <!-- 哈基米音源播放器 -->
+            <div id="hajimi-player" class="player-container">
+                <meting-js
+                    server="netease"
+                    type="playlist"
+                    id="13866167529"
+                    fixed="false"
+                    autoplay="false"
+                    theme="#9C27B0"
+                    loop="all"
+                    order="list"
+                    preload="auto"
+                    list-folded="false"
+                    list-max-height="400px">
+                </meting-js>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Powered by <a href="https://github.com/DIYgod/APlayer" target="_blank">APlayer</a> & <a href="https://github.com/metowolf/MetingJS" target="_blank">MetingJS</a></p>
+        </div>
+    </div>
+
+    <!-- APlayer JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+
+    <!-- Meting JS -->
+    <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
+
+    <!-- 自定义脚本 -->
+    <script src="js/app.js"></script>
+</body>
+</html>
